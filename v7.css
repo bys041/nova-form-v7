@@ -1,0 +1,32 @@
+#language7{display:flex;gap:2px;background:#eef1eb;border:1px solid #d6dfd9;border-radius:11px;padding:3px;margin:8px 0}
+#language7 button{border:none;font:600 14px Arial;background:none;padding:9px 6px;flex:1;justify-content:center;color:#174347;border-radius:8px}
+#language7 button[aria-pressed=true]{background:#103c3d;color:white}
+html[lang=en]{--per7:"Unit";--amt7:"Amount"}
+@media screen and (min-width:1121px){
+html[lang=en] header{inset:0 auto 0 0}
+html[lang=en] main{margin:0 0 0 211px}
+}
+@media screen and (min-width:1121px) and (max-width:1250px){html[lang=en] main{margin-left:172px}}
+@media screen and (max-width:1120px){
+#language7{margin:0;flex:none}
+html[lang=en] header .identity{margin:0 0 0 auto}
+html[lang=en] header{flex-wrap:wrap}
+}
+@media screen and (max-width:850px){
+html header nav{order:5;width:100%;justify-content:space-between}
+html header .identity{margin:0}
+html header{flex-wrap:wrap}
+}
+@media screen and (max-width:540px){
+html header #explain{font-size:0;gap:0;padding:6px}
+html header #explain svg{width:19px;height:19px}
+#language7 button{padding:8px;font-size:13px}
+html[lang=en] header nav button{font-size:11px;padding-inline:4px}
+}
+html[lang=en] :is(h1,h2,h3,.product,.author,td,th,article small,.entry,.card,summary,.acRows,.bar,.line,.bookHead,.stat,.account,.track,.rail button,.lensPanel,#doc,#history){text-align:left}
+html[lang=en] :is(.top,.bar,header nav,footer){row-gap:8px}
+html[lang=en] :is(.bar,h1,h2,button,select,.kpis,.stepper,.entry,summary,.bookHead){overflow-wrap:break-word}
+html[lang=en] .stepper div{letter-spacing:0}
+html[lang=en] input[dir=auto],html[lang=en] textarea[dir=auto]{text-align:start}
+html[lang=en] .navLabel{letter-spacing:1px}
+@media print{#language7{display:none}}

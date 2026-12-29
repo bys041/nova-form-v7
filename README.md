@@ -1,12 +1,11 @@
 # NOVA FORM V7
-[Open the live demo](https://bys041.github.io/nova-form-v7/)
 
-English by default. Switch to Hebrew at any point without losing draft edits. The transcript stays in its original language.
+[Open the bilingual demo](https://bys041.github.io/nova-form-v7/)
 
-Choose **Explore the demo**, enter **2** for microphones, verify all five items and approve the quote. The expected amount is **₪10,880** before VAT. Print the quote or save it as a PDF.
+English opens with left navigation. Choose עברית for right-to-left navigation. The browser remembers your choice. Narrow screens use the original compact navigation.
 
-This static portfolio edition uses local catalog rules and a Hebrew matcher. It makes no external model calls. Use sample data only. Drafts, prices and approved quotes are kept in the current browser's local storage. Clear site data to reset. Example prices are in ILS.
+Load the example, analyze the conversation, enter the missing microphone quantity and approve the reviewed quote. Print it or save it as a PDF. Explore the price list, 3D products, client records, history and dashboard using simulated data.
 
-Open index.html in a modern browser or serve the directory as a static site. No build step or API keys required.
+This static portfolio version uses local rule-based extraction. No hosted AI, live customer database or automatic email delivery is connected. Drafts and issued quotes stay in browser storage. Use fictional data only.
 
-Yossi Shtain
+Run locally by serving this directory with a static HTTP server.
