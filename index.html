@@ -593,7 +593,7 @@ header nav button.current:hover{color:white;background:#16484c}
 </svg></template>
 <dialog id="viewer"><div class="bar"><button onclick="viewer.close()">חזרה לעריכה</button><button class="go" onclick="window.print()">הדפסה / שמירה כ־PDF</button></div><div id="doc"></div><details><summary>טיוטת דוא״ל ללקוח</summary><textarea id="email" rows="5" readonly></textarea><button id="copy">העתקה</button></details></dialog>
 <dialog id="library"><div class="bar"><h2 id="caption"></h2><button onclick="library.close()">סגירה</button></div><div id="history"></div></dialog>
-<script src="demos.js"></script><script src="locale.js"></script><script>
+<script src="demos.js?v=2"></script><script src="locale.js"></script><script>
 const products=[['כיסא משרדי',480,'כיסא כסא כיסאות כסאות כיסאות משרדיים ארגונומי'],['שולחן ישיבות',2100,'שולחן שולחנות ישיבות דיונים'],['מסך תצוגה',1750,'מסך מסכים טלוויזיה תצוגה'],['מצלמת ועידה',920,'מצלמה מצלמות מצלמת ועידה וידאו'],['רמקול',380,'רמקול רמקולים'],['מיקרופון',260,'מיקרופון מיקרופונים'],['לוח מחיק',350,'לוח לוחות מחיק מחיקים'],['ארונית אחסון',690,'ארונית ארוניות ארון ארונות אחסון'],['עמדת עבודה',1450,'עמדה עמדת עמדות שולחן עבודה'],['מקרן',2400,'מקרן מקרנים'],['זרוע למסך',215,'זרוע זרועות למסך למסכים'],['תחנת עגינה',580,'תחנת תחנות עגינה דוק']];
 const nums='אפס אחד שניים שלוש ארבע חמש שש שבע שמונה תשע עשר'.split(' ').concat(['אחת','שני','שתי','שתיים','שלושה','ארבעה','חמישה','שישה','שבעה','תשעה','עשרה']);
 function number(w){let i=nums.indexOf(w);return i<0?Number(w):i<11?i:[1,2,2,2,3,4,5,6,7,9,10][i-11]}

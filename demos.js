@@ -5,8 +5,8 @@ class NovaDemos extends HTMLElement {
     const he = document.documentElement.lang === 'he';
     root.innerHTML = `
 <style>
-:host{display:block;margin:0 0 16px;min-width:0;container-type:inline-size}
-section{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 90% 160%,#286466,transparent 64%),linear-gradient(110deg,#031e26,#073237);border-radius:17px;color:#fff;box-shadow:0 6px 18px #07323717}
+:host{display:block;margin:12px 0 16px;min-width:0;container-type:inline-size}
+section{position:relative;isolation:isolate;overflow:hidden;overflow:clip;background:radial-gradient(ellipse at 90% 160%,#286466,transparent 64%),linear-gradient(110deg,#031e26,#073237);border-radius:17px;color:#fff;box-shadow:0 6px 18px #07323717}
 section:before{content:"";position:absolute;z-index:-1;inset-inline-end:-6%;top:78%;width:58%;height:80%;border-radius:50%;border-top:1px solid #ffb173;transform:rotate(-8deg);box-shadow:0 -5px 25px #fc7b3825;pointer-events:none}
 .row,.links,button,a{display:flex;align-items:center}
 .row{gap:clamp(16px,2.5cqw,36px)}
